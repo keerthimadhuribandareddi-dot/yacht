@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #adb7d3;
+}
+
+header {
+    background-image: url('https://xclusiveyachts.com/images/page/home/webp/720/dubai-superyacht-experience.webp');
+    background-size: cover;
+    background-position: center;
+    color: rgb(101, 195, 195);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+header h1 {
+    font-size: 3em;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+header p {
+    font-size: 1.5em;
+    margin: 10px 0 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+header a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: rgb(174, 193, 229);
+    text-decoration: none;
+    border-radius: 5px;
+}
+.card-mb-4{
+    transform: (1.25)px;
+}

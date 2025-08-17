@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e6f0f7;
+}
+
+header {
+    background-color: #2a8ccb;
+    color: white;
+    text-align: center;
+    padding: 40px 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #333;
+}
+
+nav a {
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #575757;
+}
+
+section {
+    padding: 20px;
+    text-align: center;
+}
+
+.service {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+button {
+    background-color: #007bff; /* Primary blue color */
+    color: white; /* White text for contrast */
+    border: none; /* Remove default borders */
+    border-radius: 5px; /* Smooth rounded corners */
+    padding: 10px 20px; /* Add padding for size */
+    font-size: 16px; /* Slightly larger font */
+    cursor: pointer; /* Pointer cursor for hover */
+    transition: all 0.3s ease; /* Smooth hover/active effects */
+}
+
+button:hover {
+    background-color: #0056b3; /* Darker blue for hover */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Subtle shadow on hover */
+    transform: translateY(-2px); /* Lift effect */
+}
+
+button:active {
+    background-color: #004085; /* Even darker blue for active click */
+    transform: translateY(0); /* Remove lift on click */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Reduced shadow for active state */
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}

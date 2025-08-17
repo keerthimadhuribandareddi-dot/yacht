@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy a New Yacht - Luxury Yachts India</title>
+    <link rel="stylesheet" href="India.css">
+    <style>
+        footer {
+            width: 90%; /* Reduce the width to 90% of the page */
+            max-width: 1200px; /* Set a max width to ensure it doesn't become too wide */
+            margin: 20px auto; /* Center the footer horizontally and add some spacing above and below */
+            text-align: center; /* Center the text inside the footer */
+            padding: 10px 0; /* Add some padding for better visual spacing */
+            background-color: #f1f1f1; /* Optional: Background color for the footer */
+            border-radius: 10px; /* Optional: Rounded corners */
+        }
+
+        /* Standardizing image sizes for all yachts */
+        .yacht-item img {
+            width: 100%; /* Ensures the images scale to fit their container */
+            max-width: 300px; /* Sets a maximum width for the images (adjust as needed) */
+            height: auto; /* Maintains the aspect ratio of the images */
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Buy Your Dream Yacht in India</h1>
+    </header>
+
+    <nav>
+        <a href="homepage1.html">Home</a>
+        <a href="localities1.html">Localities</a>
+        <a href="contactus.html">Contact Us</a>
+    </nav>
+
+    <section class="yacht-listing">
+        <h2>Our Exclusive Collection of Yachts for Sale</h2>
+        <p>Browse our luxury yachts available for purchase. Our collection includes a variety of styles and sizes to suit every need and preference.</p>
+
+        <div class="yacht-item">
+            <img src="yacht1.jpg" alt="Luxury Yacht 1">
+            <h3>Luxury Yacht Model A</h3>
+            <p>Price: ₹10,000,000</p>
+            <p>Experience unparalleled luxury with this elegant model, featuring spacious cabins, state-of-the-art navigation systems, and exquisite interiors.</p>
+            <button onclick="checkLoginStatus('buynow.html')">Buy Now</button>
+        </div>
+
+        <div class="yacht-item">
+            <img src="yacht14.webp" alt="Luxury Yacht 2">
+            <h3>Luxury Yacht Model B</h3>
+            <p>Price: ₹15,000,000</p>
+            <p>This yacht offers exceptional performance and luxury with a stylish design, comfortable amenities, and advanced technology for an unforgettable experience.</p>
+            <button onclick="checkLoginStatus('buynow.html')">Buy Now</button>
+        </div>
+
+        <div class="yacht-item">
+            <img src="yacht15.png" alt="Luxury Yacht 3">
+            <h3>Luxury Yacht Model C</h3>
+            <p>Price: ₹20,000,000</p>
+            <p>Perfect for those seeking the ultimate in opulence, this yacht combines cutting-edge features, spacious living quarters, and a sleek, modern design.</p>
+            <button onclick="checkLoginStatus('buynow.html')">Buy Now</button>
+        </div>
+
+    </section>
+
+    <script>
+        // Function to check if the user is logged in
+        function checkLoginStatus(actionType) {
+            const username = localStorage.getItem('username');
+
+            if (username) {
+                // User is logged in, proceed with the respective action
+                if (actionType === 'buynow.html') {
+                    alert('Redirecting to purchase Luxury Yacht Model A.');
+                    window.location.href = 'buynow.html'; // Redirect to purchase page
+                } else if (actionType === 'buynow.html') {
+                    alert('Redirecting to purchase Luxury Yacht Model B.');
+                    window.location.href = 'buynow.html'; // Redirect to purchase page
+                } else if (actionType === 'buynow.html') {
+                    alert('Redirecting to purchase Luxury Yacht Model C.');
+                    window.location.href = 'buynow.html'; // Redirect to purchase page
+                }
+            } else {
+                // User is not logged in, show message
+                const shouldSignUp = confirm('You need to sign in or sign up to purchase a yacht. Do you want to sign up now?');
+
+                if (shouldSignUp) {
+                    window.location.href = 'signup.html'; // Redirect to signup page
+                } else {
+                    alert('Please sign in to complete your purchase.');
+                }
+            }
+        }
+    </script>
+
+</body>
+
+</html>

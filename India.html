@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yacht Services - India</title>
+    <link rel="stylesheet" href="India.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Yacht Services in India</h1>
+    </header>
+
+    <nav>
+        <a href="homepage1.html">Home</a>
+        <a href="localities1.html">Localities</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <section>
+        <div class="service">
+            <h2>Rent a Yacht</h2>
+            <p>Explore India’s coastlines by renting one of our luxury yachts. Perfect for events, parties, and scenic cruises.</p>
+            <button onclick="checkLoginStatus('rental')">View Rental Yachts</button>
+        </div>
+
+        <div class="service">
+            <h2>Buy a New Yacht</h2>
+            <p>Looking to own a yacht? Check out our exclusive collection of new yachts available for purchase.</p>
+            <button onclick="checkLoginStatus('buy')">Browse New Yachts</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Luxury Yachts - India. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Function to check if the user is logged in
+        function checkLoginStatus(actionType) {
+            const username = localStorage.getItem('username');
+
+            if (username) {
+                // User is logged in, proceed with the respective action
+                if (actionType === 'rental') {
+                    alert('Redirecting to Rental Yachts.');
+                    window.location.href = 'rental.html'; // Redirect to rental page
+                } else if (actionType === 'buy') {
+                    alert('Redirecting to buy page.');
+                    window.location.href = 'buy.html'; // Redirect to new yachts page
+                }
+            } else {
+                // User is not logged in, show message
+                const shouldSignUp = confirm('You need to sign in or sign up to view this content. Do you want to sign up now?');
+
+                if (shouldSignUp) {
+                    window.location.href = 'signup.html'; // Redirect to signup page
+                } else {
+                    alert('Please sign in to access this feature.');
+                }
+            }
+        }
+    </script>
+
+</body>
+
+</html>
